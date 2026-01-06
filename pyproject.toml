@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "hiring-cafe-job-matcher"
+version = "0.1.0"
+description = "Scrapes jobs you've saved on hiring.cafe and ranks them based on how well they match your resume."
+authors = ["Quinn McHugh <qpmchugh@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{include = "hiring_cafe_job_matcher"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+polars = "^1.36.1"
+openrouter = "^0.1.1"
+playwright = "^1.57.0"
+dotenv = "^0.9.9"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
