@@ -5,7 +5,6 @@ description = "Scrapes jobs you've saved on hiring.cafe and ranks them based on 
 authors = ["Quinn McHugh <qpmchugh@gmail.com>"]
 license = "MIT"
 readme = "README.md"
-packages = [{include = "hiring_cafe_job_matcher"}]
 
 [tool.poetry.dependencies]
 python = "^3.10"
